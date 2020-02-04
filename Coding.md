@@ -13,8 +13,6 @@ spaces for both C++ and plain text files (for example, CMakeLists.txt).
 New files should have unix EOLN.
 
 
-```
-
 ## Copyright header
 
 New files should have the following GPL2+ compliant header:
