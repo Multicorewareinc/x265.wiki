@@ -12,16 +12,7 @@ You are highly recommended to configure your editor to insert tabs as 4
 spaces for both C++ and plain text files (for example, CMakeLists.txt).
 New files should have unix EOLN.
 
-## Recommended contents for your x265 clone .hg/hgrc file ##
 
-Adding these three lines to your x265/.hg/hgrc file (you may have to
-create it) helps TortoiseHg to generate web links from issue identifiers
-in commit messages (#NNNN).
-
-```
-[tortoisehg]
-issue.regex = #(\d+)\b
-issue.link = https://bitbucket.org/multicoreware/x265/issue/{1}/
 ```
 
 ## Copyright header
