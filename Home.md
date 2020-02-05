@@ -34,7 +34,7 @@ To ensure your build of x265 is capable of full performance, install
 [NASM](http://www.nasm.us/pub/nasm/releasebuilds/?C=M;O=D) 2.13 or newer if you are compiling from the default branch to compile
 assembly primitives.  Then follow these easy steps:
 
-For detailed instructions, consult our build [README](https://bitbucket.org/multicoreware/x265/src/tip/build/README.txt?at=default).  Basic instructions are outlined below.
+For detailed instructions, consult our build [README](https://bitbucket.org/multicoreware/x265_git/src/master/build/README.txt).  Basic instructions are outlined below.
 
 ## Linux Instructions ##
 ```
