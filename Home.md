@@ -3,7 +3,7 @@
 * [Mission Statement](Mission)
 * Online [documentation](http://x265.readthedocs.org/en/default/)
 * Mailing list [x265-devel@videolan.org](http://mailman.videolan.org/listinfo/x265-devel)
-* HOWTO [Contribute](https://bitbucket.org/multicoreware/x265/wiki/Contribute) patches to x265
+* HOWTO [Contribute](Contribute) patches to x265
 * HOWTO add a new encoder performance [primitive](Primitive)
 * HOWTO [cross compile](CrossCompile) from Linux to Windows
 * Regression [test harness](https://bitbucket.org/sborho/test-harness) with profile-guided optimizations
