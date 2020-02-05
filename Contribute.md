@@ -21,9 +21,9 @@ You must download the document, fill it in, return it to us by one of the method
 
 ## Release Management ##
 
-x265 will follow Mercurial's standard [branching](http://mercurial.selenic.com/wiki/StandardBranching) methodology.  The repository will have two named branches, stable and default.  The default branch is where all new development will be performed, while the stable branch is for bug fixes only until we get to a release cycle.  Each time a bug fix commit is made to stable, that bug fix is merged into the default branch.
+x265 will follow Git's standard [branching](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows) methodology.  The repository will have two named branches, stable and master.  The master branch is where all new development will be performed, while the stable branch is for bug fixes only until we get to a release cycle.  Each time a bug fix commit is made to stable, that bug fix is merged into the master branch.
 
-When we decide we want to release the contents of the default branch, we merge the default branch onto stable and then begin a short period of heavy testing leading up to a new revision tag being made on the stable branch.  Once the tag is made, the default branch is opened again for new development.
+When we decide we want to release the contents of the master branch, we merge the master branch onto stable and then begin a short period of heavy testing leading up to a new revision tag being made on the stable branch.  Once the tag is made, the master branch is opened again for new development.
 
 Since this is such a young project, there will be no set release tag cadence.  It will happen as often as is convenient and necessary, but hopefully at least once a month.
 
