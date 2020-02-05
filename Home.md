@@ -39,7 +39,7 @@ For detailed instructions, consult our build [README](https://bitbucket.org/mult
 ## Linux Instructions ##
 ```
 # ubuntu packages:
-$ sudo apt-get install mercurial cmake cmake-curses-gui build-essential yasm
+$ sudo apt-get install git-all cmake cmake-curses-gui build-essential yasm
 # Note: if the packaged yasm is older than 1.2, you must download yasm (1.3 recommended) and build it
 # If you are compiling off the default branch after release of v2.6, you must have nasm (2.13 or newer) installed and added to your path
 
@@ -56,7 +56,7 @@ We also support cross-compilation for ARM targets from linux platforms on x86 ta
 14.04 running on an x86 CPU. On other distributions, package names and names of cross compilation tools may differ. This is an experimental feature, and has undergone very limited testing. 
 
 ```
-$ sudo apt-get install mercurial cmake cmake-curses-gui build-essential gcc-arm-linux-gnueabi g++-arm-linux-gnueabi
+$ sudo apt-get install git-all cmake cmake-curses-gui build-essential gcc-arm-linux-gnueabi g++-arm-linux-gnueabi
 $ git clone https://bitbucket.org/multicoreware/x265_git.git
 $ cd x265/build/arm-linux
 $ ./make-Makefiles.bash
