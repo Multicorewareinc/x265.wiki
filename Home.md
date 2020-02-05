@@ -15,7 +15,7 @@
 
 # Release tarballs
 
-Source release zip files can be downloaded from [ftp.videolan.org](http://ftp.videolan.org/pub/videolan/x265/) or [x265 Downloads page](https://bitbucket.org/multicoreware/x265/downloads)
+Source release zip files can be downloaded from [ftp.videolan.org](http://ftp.videolan.org/pub/videolan/x265/) or [x265 Downloads page](https://bitbucket.org/multicoreware/x265_git/downloads/)
 ```
 MD5 (x265_2.9.tar.gz) = 693ee4ce7929a59735f441107310f0bb
 MD5 (x265_3.0.tar.gz) = 8ff1780246bb7ac8506239f6129c04ec
