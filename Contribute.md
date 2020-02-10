@@ -29,9 +29,9 @@ Since this is such a young project, there will be no set release tag cadence.  I
 
 ## Patch generation ##
 
-This section assumes you have a working knowledge of Mercurial and GIT and its
-concepts.  If you are completely new to distributed revision controls,
-I recommend reading http://hginit.com and https://git-scm.com/docs/git.  If you are familiar with git
+This section assumes you have a working knowledge of GIT and its
+concepts.  If you are completely new to distributed revision control,
+I recommend reading https://git-scm.com/docs/git.  If you are familiar with git
 and unfamiliar with Mercurial, this
 [Mercurial Wiki page](http://mercurial.selenic.com/wiki/GitConcepts)
 can explain how git concepts map to Mercurial.  This [blog](http://stevelosh.com/blog/2009/08/a-guide-to-branching-in-mercurial/) post about git and hg may also be helpful.
@@ -80,48 +80,34 @@ apply cleanly on the maintainer's repository:
    essentially want to checkout the tip of the main x265 repository.
    *CLI: hg up -r <X265TIP>*
 
-4. Now that the x265 tip is checked out, you select your tipmost commit
-   in the graph and then select a file within that commit, right click
-   and select "Revert to Revision..." from the context menu.  In the
-   revert dialog check "Revert all files to this revision", then click OK.
-   *CLI: hg revert -a -r <YOURTIP>*
-
-After step 4, your working directory parent revision (the basis of your
+After step 3, your working directory parent revision (the basis of your
 new commits) will be the current x265 tip revision and all of the accumulated
 commits you have made to your x265 source tree will appear as new diffs.  At
-this point you can review all of the changes you have made.  You can
-remove inadvertent changes using the shelve tool, or revert entire files
-via the commit/shelve tool context menus.  You can also "shelve" changes into
-patch files for later use using the shelve tool.  Once you are happy
-with the diffs you see in the commit tool, you can begin making new
+this point you can review all of the changes you have made. Once you are happy
+with the diffs you see in the terminal, you can begin making new
 clean commits.
 
-5. Make a meaningful commit message.  The first line should be a quick
+4. Make a meaningful commit message.  The first line should be a quick
    summary.  If necessary, add a blank line and then a longer explanation.
 
-6. Small coherent commits are better than one large commit, for many reasons
+5. Small coherent commits are better than one large commit, for many reasons
    a) they are easier to review
    b) they are easier to backout, should it be necessary
    c) they make the revision history (particularly annotations) more valuable
 
-7. Separate white-space changes from logic changes.  Commits should never do both
-
-The TortoiseHg commit tool allows you do de-select files and changes
-within files to withold those changes from the commit.  In this way you
-can iteratively commit your changes into a series of nice clean patches.
+6. Separate white-space changes from logic changes.  Commits should never do both
 
 Now build and test the last commit to ensure all tests pass, etc.
 If any performance improvements are intended, the amount gained should
 be included in the email subject or body, or in the commit message
 itself.
 
-Finally you can email your patches to the mailing list.  Select them all in
-the revision graph, right click -> Export -> Email patches.  The mailing list
-is x265-devel@videolan.org, and you need to be a subscriber to submit mail.
+Finally you can email your patches to the mailing list.  
+The mailing list is x265-devel@videolan.org, and you need to be a subscriber to submit mail.
 
 Patches intended for the stable branch should be flagged with [STABLE]
 
-See also the TortoiseHg [manual](http://tortoisehg.bitbucket.org/manual/2.0/patches.html)
+See also the Git [manual](https://git-scm.com/docs/git-format-patch)
 
 Once you email these patches to the mailing list, you merge your new
 patch commit(s) with your previous tip and then you can continue
@@ -138,11 +124,6 @@ for continuing on:
 
 In any case, you want to discard your old line of development and start
 your new work from the current x265 tip.
-
-Experienced Mercurial users will often use MQ and/or rebase for this workflow.
-I suggest reading about them if you intend to work on Mercurial projects with
-patch based work-flows.
-
 
 ## API Change Responsibilities ##
 
