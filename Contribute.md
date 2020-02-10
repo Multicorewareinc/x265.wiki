@@ -97,7 +97,6 @@ Finally you can email your patches to the mailing list.
 
 7. To generate a patch , got to the repository folder in your terminal.
 
-
 *CLI :git diff > patch-name.patch*
 
 Now build and test the last commit to ensure all tests pass, etc.
