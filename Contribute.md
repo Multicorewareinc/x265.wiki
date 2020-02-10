@@ -81,11 +81,12 @@ After step 3, your working directory parent revision (the basis of your new comm
 
 1. Small coherent commits are better than one large commit, for many reasons
 
-* they are easier to review
+    * they are easier to review
 
-* they are easier to backout, should it be necessary
+    * they are easier to backout, should it be necessary
 
-* they make the revision history (particularly annotations) more valuable
+    * they make the revision history (particularly annotations) more valuable
+
 
 1. Separate white-space changes from logic changes.  Commits should never do both
 
