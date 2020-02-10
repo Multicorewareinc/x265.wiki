@@ -64,28 +64,24 @@ submission to our mailing list, the primary goal here is to rebase all
 of your changes on top of the current x265 tip so your patches will
 apply cleanly on the maintainer's repository:
 
-(these instructions are based on TortoiseHg, since its partial commit feature
- and shelve tool makes this work flow work much more efficient).
+(these instructions are recommended to be done on terminal (either windows commnand prompt/git bash terminal/ if windows OS or linux terminal in case of Linux OS or ios terminal incase of iOs)
 
-1. Before beginning, open the commit tool, refresh it, and make sure all
-   of your changes have been checked in, or reverted if you did not want
-   to keep them.  You must start with a clean working directory.
-   *CLI: hg status ; hg commit or hg revert*
+1. Before beginning , make sure all of your changes have been checked in, or reverted if you did not want
+   to keep them.  You must start with a clean working directory. Open the folder which contains 
+   *CLI: git status ; git commit or git reset --hard*
 
 2. Ensure your changes have been merged with the tip of x265.  Do a pull
    just to be sure, and merge with any newly pulled changesets.
-   *CLI: hg pull && hg merge && hg commit*
+   *CLI: git fetch && git merge or git pull*
 
 3. Now update to (checkout) the last (tipmost) pulled changeset.  You
    essentially want to checkout the tip of the main x265 repository.
-   *CLI: hg up -r <X265TIP>*
+   *CLI: git checkout <X265TIP>*
 
 After step 3, your working directory parent revision (the basis of your
 new commits) will be the current x265 tip revision and all of the accumulated
 commits you have made to your x265 source tree will appear as new diffs.  At
-this point you can review all of the changes you have made. Once you are happy
-with the diffs you see in the terminal, you can begin making new
-clean commits.
+this point you can review all of the changes you have made. You can remove inadvertent changes or revert entire files using *git revert <commit>*. Once you are happy with the diffs you see in the terminal, you can begin making new clean commits.
 
 4. Make a meaningful commit message.  The first line should be a quick
    summary.  If necessary, add a blank line and then a longer explanation.
@@ -102,7 +98,10 @@ If any performance improvements are intended, the amount gained should
 be included in the email subject or body, or in the commit message
 itself.
 
-Finally you can email your patches to the mailing list.  
+Finally you can email your patches to the mailing list.
+7. To generate a patch , got to the repository folder in your terminal.
+*CLI :git diff > patch-name.patch *
+
 The mailing list is x265-devel@videolan.org, and you need to be a subscriber to submit mail.
 
 Patches intended for the stable branch should be flagged with [STABLE]
