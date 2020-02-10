@@ -29,16 +29,16 @@ Since this is such a young project, there will be no set release tag cadence.  I
 
 ## Patch generation ##
 
-This section assumes you have a working knowledge of Mercurial and its
-concepts.  If you are completely new to distributed revision control,
-I recommend reading http://hginit.com.  If you are familiar with git
+This section assumes you have a working knowledge of Mercurial and GIT and its
+concepts.  If you are completely new to distributed revision controls,
+I recommend reading http://hginit.com https://git-scm.com/docs/git.  If you are familiar with git
 and unfamiliar with Mercurial, this
 [Mercurial Wiki page](http://mercurial.selenic.com/wiki/GitConcepts)
 can explain how git concepts map to Mercurial.  This [blog](http://stevelosh.com/blog/2009/08/a-guide-to-branching-in-mercurial/) post about git and hg may also be helpful.
 
 The first rule for contributing changes is to never develop from a
 downloaded source package.  Always clone the x265 main repository at
-https://bitbucket.org/multicoreware/x265 and then develop within your
+https://bitbucket.org/multicoreware/x265_git and then develop within your
 cloned repository so your changes can be revisioned controlled from the
 beginning.
 
