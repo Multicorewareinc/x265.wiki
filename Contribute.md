@@ -107,9 +107,9 @@ itself.
 
 The mailing list is x265-devel@videolan.org, and you need to be a subscriber to submit mail.
 
-Patches intended for the stable branch should be flagged with [STABLE]
+Patches for a branch should be flagged with branch name Eg: [MASTER]
 
-See also the Git [manual](https://git-scm.com/docs/git-format-patch)
+See also the Git [manual](https://git-scm.com/docs/git-diff)
 
 Once you email these patches to the mailing list, you merge your new
 patch commit(s) with your previous tip and then you can continue
@@ -129,7 +129,7 @@ your new work from the current x265 tip.
 
 **Maintenance of Hg repository** 
 
-Once your patch is approved and pushed to the x265 git repository, we have automated the process of getting all the new patches from the git repository and import & push it to the respective branch of x265 Hg repository. But this way we ensure both the VCS are in sync and up to date.
+Once your patch is approved and pushed to the x265 Git repository, we have automated the process of getting all the new patches from the git repository and importing & pushing it to the respective branch of x265 Hg repository. But this way we ensure both the VCS are in sync and up to date.
 
 ## API Change Responsibilities ##
 
