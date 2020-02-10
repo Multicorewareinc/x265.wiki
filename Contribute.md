@@ -123,6 +123,10 @@ for continuing on:
 In any case, you want to discard your old line of development and start
 your new work from the current x265 tip.
 
+**Maintenance of Hg repository** 
+
+Once your patch is approved and pushed to the x265 git repository, we have automated the process of getting all the new patches from the git repository and import & push it to the respective branch of x265 Hg repository. But this way we ensure both the VCS are in sync and up to date.
+
 ## API Change Responsibilities ##
 
 If you introduce a new x265_param member, you must add documentation for it and make it fully configurable.
