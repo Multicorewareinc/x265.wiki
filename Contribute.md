@@ -31,7 +31,7 @@ Since this is such a young project, there will be no set release tag cadence.  I
 
 This section assumes you have a working knowledge of Mercurial and GIT and its
 concepts.  If you are completely new to distributed revision controls,
-I recommend reading http://hginit.com https://git-scm.com/docs/git.  If you are familiar with git
+I recommend reading http://hginit.com and https://git-scm.com/docs/git.  If you are familiar with git
 and unfamiliar with Mercurial, this
 [Mercurial Wiki page](http://mercurial.selenic.com/wiki/GitConcepts)
 can explain how git concepts map to Mercurial.  This [blog](http://stevelosh.com/blog/2009/08/a-guide-to-branching-in-mercurial/) post about git and hg may also be helpful.
