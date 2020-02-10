@@ -66,25 +66,18 @@ apply cleanly on the maintainer's repository:
 
 (these instructions are recommended to be done on terminal (either windows commnand prompt/git bash terminal/ if windows OS or linux terminal in case of Linux OS or ios terminal incase of iOs)
 
-1. Before beginning , make sure all of your changes have been checked in, or reverted if you did not want
-   to keep them.  You must start with a clean working directory. Open the folder which contains 
-   *CLI: git status ; git commit or git reset --hard*
+1. Before beginning , make sure all of your changes have been checked in, or reverted if you did not want to keep them. You must start with a clean working directory. Open the folder which contains 
+*CLI: git status ; git commit or git reset --hard*
 
-2. Ensure your changes have been merged with the tip of x265.  Do a pull
-   just to be sure, and merge with any newly pulled changesets.
-   *CLI: git fetch && git merge or git pull*
+2. Ensure your changes have been merged with the tip of x265.  Do a pull just to be sure, and merge with any newly pulled changesets.
+*CLI: git fetch && git merge or git pull*
 
-3. Now update to (checkout) the last (tipmost) pulled changeset.  You
-   essentially want to checkout the tip of the main x265 repository.
-   *CLI: git checkout <X265TIP>*
+3. Now update to (checkout) the last (tipmost) pulled changeset.  You essentially want to checkout the tip of the main x265 repository.
+*CLI: git checkout <X265TIP>*
 
-After step 3, your working directory parent revision (the basis of your
-new commits) will be the current x265 tip revision and all of the accumulated
-commits you have made to your x265 source tree will appear as new diffs.  At
-this point you can review all of the changes you have made. You can remove inadvertent changes or revert entire files using *git revert <commit>*. Once you are happy with the diffs you see in the terminal, you can begin making new clean commits.
+After step 3, your working directory parent revision (the basis of your new commits) will be the current x265 tip revision and all of the accumulated commits you have made to your x265 source tree will appear as new diffs.  At this point you can review all of the changes you have made. You can remove inadvertent changes or revert entire files using *git revert <commit>*. Once you are happy with the diffs you see in the terminal, you can begin making new clean commits.
 
-4. Make a meaningful commit message.  The first line should be a quick
-   summary.  If necessary, add a blank line and then a longer explanation.
+4. Make a meaningful commit message.  The first line should be a quick summary.  If necessary, add a blank line and then a longer explanation.
 
 5. Small coherent commits are better than one large commit, for many reasons
    a) they are easier to review
@@ -99,8 +92,15 @@ be included in the email subject or body, or in the commit message
 itself.
 
 Finally you can email your patches to the mailing list.
+
 7. To generate a patch , got to the repository folder in your terminal.
-*CLI :git diff > patch-name.patch *
+
+*CLI :git diff > patch-name.patch*
+
+Now build and test the last commit to ensure all tests pass, etc.
+If any performance improvements are intended, the amount gained should
+be included in the email subject or body, or in the commit message
+itself.
 
 The mailing list is x265-devel@videolan.org, and you need to be a subscriber to submit mail.
 
