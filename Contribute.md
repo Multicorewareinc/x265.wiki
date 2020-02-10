@@ -66,10 +66,9 @@ apply cleanly on the maintainer's repository:
 
 (these instructions are recommended to be done on terminal (either windows commnand prompt/git bash terminal/ if windows OS or linux terminal in case of Linux OS or ios terminal incase of iOs)
 
-1. Before beginning , make sure all of your changes have been checked in, or reverted if you did not want to keep them. You must start with a clean working directory. Open the folder which contains 
-*CLI: git status ; git commit or git reset --hard*
+1. Before beginning , make sure all of your changes have been checked in, or reverted if you did not want to keep them. You must start with a clean working directory. Open the folder which contains *CLI: git status ; git commit or git reset --hard* 
 
-2. Ensure your changes have been merged with the tip of x265.  Do a pull just to be sure, and merge with any newly pulled changesets.
+1. Ensure your changes have been merged with the tip of x265.  Do a pull just to be sure, and merge with any newly pulled changesets.
 
 *CLI: git fetch && git merge or git pull*
 
