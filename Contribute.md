@@ -66,14 +66,13 @@ apply cleanly on the maintainer's repository:
 
 (these instructions are recommended to be done on terminal (either windows commnand prompt/git bash terminal/ if windows OS or linux terminal in case of Linux OS or ios terminal incase of iOs)
 
-1. Before beginning , make sure all of your changes have been checked in, or reverted if you did not want to keep them. You must start with a clean working directory. Open the folder which contains *CLI: git status ; git commit or git reset --hard* 
+1. Before beginning , make sure all of your changes have been checked in, or reverted if you did not want to keep them. You must start with a clean working directory. Login to the terminal and go to the folder which contains the repository. 
+*CLI: git status ; git commit or git reset --hard* 
 
-1. Ensure your changes have been merged with the tip of x265.  Do a pull just to be sure, and merge with any newly pulled changesets.
-
+1. Ensure your changes have been merged with the tip of x265.  Do a pull just to be sure, and merge with any newly pulled changesets. 
 *CLI: git fetch && git merge or git pull*
 
-3. Now update to (checkout) the last (tipmost) pulled changeset.  You essentially want to checkout the tip of the main x265 repository.
-
+1. Now update to (checkout) the last (tipmost) pulled changeset.  You essentially want to checkout the tip of the main x265 repository.
 *CLI: git checkout <X265TIP>*
 
 After step 3, your working directory parent revision (the basis of your new commits) will be the current x265 tip revision and all of the accumulated commits you have made to your x265 source tree will appear as new diffs.  At this point you can review all of the changes you have made. You can remove inadvertent changes or revert entire files using *git revert <commit>*. Once you are happy with the diffs you see in the terminal, you can begin making new clean commits.
