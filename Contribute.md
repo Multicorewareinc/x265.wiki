@@ -101,6 +101,7 @@ Finally you can email your patches to the mailing list.
 1. Make sure you have committed your changes . Check this by issuing ***git log*** and verify if your new commit appears on top.
 1. Once your new commit is seen , use the format-patch command to generate patches
 ***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches>*** 
+
 Eg : ***git format-patch master -1 cd9dda0793c5b874c711eafe5ffde15c0ac208cc -o patches***
 1. You should be able to see your new patches in the directory which was mentioned . The patches will have the commit message of the specific commit
 Now build and test the last commit to ensure all tests pass, etc.
