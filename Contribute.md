@@ -106,6 +106,7 @@ Finally you can email your patches to the mailing list.
 ***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches>*** 
 * Eg : ***git format-patch master -1 cd9dda0793c5b874c711eafe5ffde15c0ac208cc -o patches***
 1. You should be able to see your new patches in the directory which was mentioned . The patches will have the commit message of the specific commit
+
 Now build and test the last commit to ensure all tests pass, etc.
 If any performance improvements are intended, the amount gained should
 be included in the email subject or body, or in the commit message
