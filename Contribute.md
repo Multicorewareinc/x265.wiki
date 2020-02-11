@@ -100,7 +100,9 @@ Finally you can email your patches to the mailing list.
 1. To generate a patch , got to the repository folder in your terminal.
 1. Make sure you have committed your changes . Check this by issuing ***git log*** and verify if your new commit appears on top.
 1. Once your new commit is seen , use the format-patch command to generate patches
-***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches*** Eg : ***git format-patch master -1 cd9dda0793c5b874c711eafe5ffde15c0ac208cc -o patches***
+***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches*** 
+
+Eg : ***git format-patch master -1 cd9dda0793c5b874c711eafe5ffde15c0ac208cc -o patches***
 
 Now build and test the last commit to ensure all tests pass, etc.
 If any performance improvements are intended, the amount gained should
