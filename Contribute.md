@@ -100,10 +100,9 @@ Finally you can email your patches to the mailing list.
 1. To generate a patch , got to the repository folder in your terminal.
 1. Make sure you have committed your changes . Check this by issuing ***git log*** and verify if your new commit appears on top.
 1. Once your new commit is seen , use the format-patch command to generate patches
-***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches*** 
-
+***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches>*** 
 Eg : ***git format-patch master -1 cd9dda0793c5b874c711eafe5ffde15c0ac208cc -o patches***
-
+1. You should be able to see your new patches in the directory which was mentioned . The patches will have the commit message of the specific commit
 Now build and test the last commit to ensure all tests pass, etc.
 If any performance improvements are intended, the amount gained should
 be included in the email subject or body, or in the commit message
@@ -133,7 +132,7 @@ your new work from the current x265 tip.
 
 **Maintenance of Hg repository** 
 
-Once your patch is approved and pushed to the x265 Git repository, we have automated the process of getting all the new patches from the git repository and importing & pushing it to the respective branch of x265 Hg repository. But this way we ensure both the VCS are in sync and up to date.
+Once your patch is approved and pushed to the x265 Git repository, we have automated the process of getting all the new patches from the git repository and importing & pushing it to the respective branch of x265 Hg repository. By this way we ensure both the VCS are in sync and up to date.
 
 ## API Change Responsibilities ##
 
