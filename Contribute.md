@@ -78,7 +78,7 @@ apply cleanly on the maintainer's repository:
 After step 3, your working directory parent revision (the basis of your
 new commits) will be the current x265 tip revision and all of the accumulated
 commits you have made to your x265 source tree will appear as new diffs.  At
-this point you can review all of the changes you have made.  You can remove inadvertent changes using the ***git stash*** command that temporarily shelves (or stashes) changes you've made to your working copy so you can work on something else, and then come back and re-apply[[https://git-scm.com/docs/git-stash]] them later on, or revert entire files using command ***git reset --hard***.Once you are happy with the diffs you see in the commit tool, you can begin making new clean commits.
+this point you can review all of the changes you have made.  You can remove inadvertent changes using the ***git stash*** command that temporarily shelves (or stashes) changes you've made to your working copy so you can work on something else, and then come back and [re-apply](https://git-scm.com/docs/git-stash) them later on, or revert entire files using command ***git reset --hard***.Once you are happy with the diffs you see in the commit tool, you can begin making new clean commits.
 
 1. Make a meaningful commit message.  The first line should be a quick summary.  If necessary, add a blank line and then a longer explanation.
 
