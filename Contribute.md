@@ -98,7 +98,9 @@ itself.
 Finally you can email your patches to the mailing list.
 
 1. To generate a patch , got to the repository folder in your terminal.
-***CLI :git diff > patch-name.patch***
+1. Make sure you have committed your changes . Check this by issuing ***git log*** and verify if your new commit appears on top.
+1. Once your new commit is seen , use the format-patch command to generate patches
+***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches*** Eg : ***git format-patch master -1 cd9dda0793c5b874c711eafe5ffde15c0ac208cc -o patches***
 
 Now build and test the last commit to ensure all tests pass, etc.
 If any performance improvements are intended, the amount gained should
@@ -109,7 +111,7 @@ The mailing list is x265-devel@videolan.org, and you need to be a subscriber to 
 
 Patches for a branch should be flagged with branch name Eg: [MASTER]
 
-See also the Git [manual](https://git-scm.com/docs/git-diff)
+See also the Git [manual](https://git-scm.com/docs/git-format-patch)
 
 Once you email these patches to the mailing list, you merge your new
 patch commit(s) with your previous tip and then you can continue
