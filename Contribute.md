@@ -13,7 +13,7 @@ We use a mailing list to communicate and review patches:
 
 ## Contributor License Agreement ##
 
-As is common for Open Source projects, we require a signed [contributor agreement](https://bitbucket.org/multicoreware/x265/downloads/x265ContributorAgreement.pdf)
+As is common for Open Source projects, we require a signed [contributor agreement](https://bitbucket.org/multicoreware/x265_git/downloads/x265ContributorAgreement.pdf)
 before we can accept changes.  This protects the project from being sued by former
 contributors (or their employers) for copyright or patent infringement.
 
