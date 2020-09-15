@@ -33,7 +33,7 @@ This section assumes you have a working knowledge of GIT and its
 concepts.  If you are completely new to distributed revision control,
 I recommend reading https://git-scm.com/docs/git.  If you are familiar with git
 and unfamiliar with Mercurial, this
-[Mercurial Wiki page](http://mercurial.selenic.com/wiki/GitConcepts)
+[Mercurial Wiki page](https://www.mercurial-scm.org/wiki/GitConcepts)
 can explain how git concepts map to Mercurial.  This [blog](http://stevelosh.com/blog/2009/08/a-guide-to-branching-in-mercurial/) post about git and hg may also be helpful.
 
 The first rule for contributing changes is to never develop from a
