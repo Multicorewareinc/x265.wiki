@@ -1,7 +1,7 @@
 ![x265LogoSmall.png](https://bitbucket.org/repo/49Lnnp/images/1414030778-x265LogoSmall.png) 
 # x265 HEVC Encoder
 * [Mission Statement](Mission)
-* Online [documentation](http://x265.readthedocs.org/en/default/)
+* Online [documentation](https://x265.readthedocs.io/en/master/)
 * Mailing list [x265-devel@videolan.org](http://mailman.videolan.org/listinfo/x265-devel)
 * HOWTO [Contribute](Contribute) patches to x265
 * HOWTO add a new encoder performance [primitive](Primitive)
@@ -115,11 +115,11 @@ the build/linux/multilib.sh script.  For Windows, there are similar
 vc*-x86_64/multilib.bat files that demonstrate how combined static
 libraries can be built.
 
-See also [multilib docs](http://x265.readthedocs.org/en/default/api.html#multi-library-interface).
+See also [multilib docs](https://x265.readthedocs.io/en/master/api.html#multi-library-interface).
 
 # Command line interface #
 
 The Makefile/solution builds a static encoder.lib library and a standalone
 ***x265*** executable that aims to be similar to x264 in its command
 line interface.  Running without arguments shows you the command line
-help. See also the online [documentation](http://x265.readthedocs.org/en/default/)
+help. See also the online [documentation](https://x265.readthedocs.io/en/master/)
