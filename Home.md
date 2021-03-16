@@ -24,6 +24,7 @@ MD5 (x265_3.1.1.tar.gz) = 248a4cdbd93e9a493c78ef0c07863b34
 MD5 (x265_3.1.2.tar.gz) = a528ab27660d6bcfc46188ae602b3c2e
 MD5 (x265_3.2.tar.gz) = 374e6359a00d17fd82195c02c341c861
 MD5 (x265_3.2.1.tar.gz) = 94808045a34d88a857e5eaf3f68f4bca
+MD5 (x265_3.5.tar.gz) = deb5df5cb2ec17bdbae6ac6bbc3b1eef
 ```
 
 # Building x265
