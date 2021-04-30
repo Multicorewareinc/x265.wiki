@@ -96,7 +96,7 @@ sourcing the appropriate shell script). For example:
 $ source /opt/intel/composerxe/bin/compilervars.sh intel64
 $ cd repos/x265/build/linux
 $ export CMAKE_CXX_COMPILER=icpc
-$ export CMAKE_CC_COMPUILER=icc
+$ export CMAKE_CC_COMPILER=icc
 $ ./make-Makefiles
 $ make
 ```
