@@ -6,7 +6,7 @@
 * HOWTO [Contribute](Contribute) patches to x265
 * HOWTO add a new encoder performance [primitive](Primitive)
 * HOWTO [cross compile](CrossCompile) from Linux to Windows
-* Regression [test harness](https://bitbucket.org/sborho/test-harness) with profile-guided optimizations
+* Regression test harness with profile-guided optimizations
 * [Coding Style](Coding)
 * [TODO list](TODO)
 * [Profiling](Profiling) with VTune
