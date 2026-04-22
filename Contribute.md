@@ -38,7 +38,7 @@ can explain how git concepts map to Mercurial.  This [blog](http://stevelosh.com
 
 The first rule for contributing changes is to never develop from a
 downloaded source package.  Always clone the x265 main repository at
-https://bitbucket.org/multicoreware/x265_git and then develop within your
+https://github.com/Multicorewareinc/x265 and then develop within your
 cloned repository so your changes can be revisioned controlled from the
 beginning.
 
