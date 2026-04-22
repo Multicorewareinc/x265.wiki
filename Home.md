@@ -40,7 +40,7 @@ To ensure your build of x265 is capable of full performance, install
 [NASM](http://www.nasm.us/pub/nasm/releasebuilds/?C=M;O=D) 2.13 or newer if you are compiling from the default branch to compile
 assembly primitives.  Then follow these easy steps:
 
-For detailed instructions, consult our build [README](https://bitbucket.org/multicoreware/x265_git/src/master/build/README.txt).  Basic instructions are outlined below.
+For detailed instructions, consult our build [README](https://github.com/Multicorewareinc/x265#).  Basic instructions are outlined below.
 
 ## Linux Instructions ##
 ```
@@ -49,7 +49,7 @@ $ sudo apt-get install git-all cmake cmake-curses-gui build-essential yasm
 # Note: if the packaged yasm is older than 1.2, you must download yasm (1.3 recommended) and build it
 # If you are compiling off the default branch after release of v2.6, you must have nasm (2.13 or newer) installed and added to your path
 
-$ git clone https://bitbucket.org/multicoreware/x265_git.git
+$ git clone https://github.com/Multicorewareinc/x265.git
 $ cd x265/build/linux
 $ ./make-Makefiles.bash
 $ make
@@ -63,14 +63,14 @@ We also support cross-compilation for ARM targets from linux platforms on x86 ta
 
 ```
 $ sudo apt-get install git-all cmake cmake-curses-gui build-essential gcc-arm-linux-gnueabi g++-arm-linux-gnueabi
-$ git clone https://bitbucket.org/multicoreware/x265_git.git
+$ git clone https://github.com/Multicorewareinc/x265.git
 $ cd x265/build/arm-linux
 $ ./make-Makefiles.bash
 $ make
 ```
 ## Windows (Visual Studio) Instructions ##
 ```
-$ git clone https://bitbucket.org/multicoreware/x265_git.git
+$ git clone https://github.com/Multicorewareinc/x265.git
 ```
 
 Then run make-solutions.bat in the build\ folder that corresponds to
