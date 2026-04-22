@@ -50,7 +50,7 @@ SET(CMAKE_ASM_YASM_COMPILER yasm)
 
 In theory, the line defining CMAKE_ASM_YASM_COMPILER should not be required, but we haven't figured out how to make cmake not try and find a cross-compile prefixed yasm executable.  Your version of cmake may not require this.
 
-For compiling using msys, see https://bitbucket.org/multicoreware/x265_git/src/master/build/msys/?at=master (NB the -G "Msys makefiles" is for cmake on windows only).
+For compiling using msys, see https://github.com/Multicorewareinc/x265/tree/master/build/msys (NB the -G "Msys makefiles" is for cmake on windows only).
 
 ### 32-bit statically linked ###
 Zyrill set up his Ubuntu build environment to produce statically linked (32-bit and 64-bit) binaries. For the 32-bit compilation, the CMake configuration file has to be amended as follows:
