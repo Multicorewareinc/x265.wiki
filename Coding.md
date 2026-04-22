@@ -5,7 +5,7 @@ the coding style already in place.
 
 x265's coding style is both documented in and enforced by
 [uncrustify](http://uncrustify.sourceforge.net/). Our uncrustify
-[configuration](https://bitbucket.org/multicoreware/x265_git/src/master/doc/uncrustify/codingstyle.cfg?at=master)
+[configuration](https://github.com/Multicorewareinc/x265/blob/master/doc/uncrustify/codingstyle.cfg)
 is tracked in the repository.
 
 You are highly recommended to configure your editor to insert tabs as 4
