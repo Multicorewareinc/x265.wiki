@@ -13,7 +13,7 @@ We use a mailing list to communicate and review patches:
 
 ## Contributor License Agreement ##
 
-As is common for Open Source projects, we require a signed [contributor agreement](https://github.com/Multicorewareinc/x265/releases/download/miscellaneous-files/x265ContributorAgreement.pdf)
+As is common for Open Source projects, we require a signed [contributor agreement](https://github.com/Multicorewareinc/x265/releases/download/3.3/x265ContributorAgreement.pdf)
 before we can accept changes.  This protects the project from being sued by former
 contributors (or their employers) for copyright or patent infringement.
 
