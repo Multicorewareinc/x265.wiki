@@ -98,9 +98,20 @@ If any performance improvements are intended, the amount gained should
 be included in the email subject or body, or in the commit message
 itself.
 
-Finally you can email your patches to the mailing list.
+## Patch Submission ##
+**Option A:GitHub Pull Request (Recommended)**
+Fork the repository (external contributors) or create a topic branch (maintainers) from the latest master.
+Implement your changes and keep the pull request focused on a single logical change.
+Verify that the project builds successfully in all supported bit-depth configurations and that TestBench passes for the modified architectures.
+Run:
+git clang-format origin/master
+Open a pull request targeting the master branch.
+The CI pipeline will automatically build all supported configurations and execute the CLI, regression, and threading test suites.
+Address review comments by pushing follow-up commits. Maintainers may squash commits during merge.
 
-1. To generate a patch , got to the repository folder in your terminal.
+**Option A:Mailing List**
+The traditional VideoLAN mailing-list workflow remains fully supported and is well suited for patch series.
+1. To generate a patch , go to the repository folder in your terminal.
 1. Make sure you have committed your changes . Check this by issuing ***git log*** and verify if your new commit appears on top.
 1. Once your new commit is seen , use the format-patch command to generate patches
 ***CLI :git format-patch <branch-name> <number-of-new-patches> <commit-id of the patch> -o <directory-to-store-patches>*** 
