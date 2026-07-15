@@ -21,11 +21,13 @@ You must download the document, fill it in, return it to us by one of the method
 
 ## Release Management ##
 
-x265 will follow Git's standard [branching](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows) methodology.  The repository will have two named branches, stable and master.  The master branch is where all new development will be performed, while the stable branch is for bug fixes only until we get to a release cycle.  Each time a bug fix commit is made to stable, that bug fix is merged into the master branch.
+x265 follows a Trunk-Based Development (TBD) workflow. All development is integrated into the master branch through pull requests or reviewed mailing-list patches. Contributors are expected to keep their branches short-lived and regularly rebase on the latest master to minimize integration conflicts.
 
-When we decide we want to release the contents of the master branch, we merge the master branch onto stable and then begin a short period of heavy testing leading up to a new revision tag being made on the stable branch.  Once the tag is made, the master branch is opened again for new development.
+Every change merged into master must pass the project's continuous integration (CI) checks, including builds for all supported bit-depth configurations and the relevant test suites. This ensures that master remains in a releasable state.
 
-Since this is such a young project, there will be no set release tag cadence.  It will happen as often as is convenient and necessary, but hopefully at least once a month.
+When preparing a release, the release is cut directly from a stable point on the master branch. Release candidates may undergo additional validation and testing before an official version tag is created. Bug fixes identified during release validation are merged into master following the normal review process, ensuring that the release and ongoing development remain on a single development line.
+
+There is no long-lived stable development branch. Maintenance releases, if required, are created by tagging appropriate commits from master (or from a temporary release branch, when necessary). This simplifies development, reduces merge overhead, and ensures that all contributors work against a single source of truth.
 
 ## Patch generation ##
 
@@ -109,7 +111,7 @@ Open a pull request targeting the master branch.
 The CI pipeline will automatically build all supported configurations and execute the CLI, regression, and threading test suites.
 Address review comments by pushing follow-up commits. Maintainers may squash commits during merge.
 
-**Option A:Mailing List**
+**Option B:Mailing List**
 The traditional VideoLAN mailing-list workflow remains fully supported and is well suited for patch series.
 1. To generate a patch , go to the repository folder in your terminal.
 1. Make sure you have committed your changes . Check this by issuing ***git log*** and verify if your new commit appears on top.
