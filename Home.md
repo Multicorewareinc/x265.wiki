@@ -36,7 +36,7 @@ MD5 (x265_4.3.tar.gz) = 17bfc52913b2d97ce23a764a27544957
 
 # Building x265
 
-To compile x265 you must first install Git and [CMake](http://www.cmake.org/cmake/resources/software.html) 2.8.8 or later.
+To compile x265 you must first install Git and [CMake](http://www.cmake.org/cmake/resources/software.html) 3.10.0 or later.
 To ensure your build of x265 is capable of full performance, install
 [YASM](http://www.tortall.net/projects/yasm/releases) 1.2.0 or newer if you are using x265 v2.6 or older, or
 [NASM](http://www.nasm.us/pub/nasm/releasebuilds/?C=M;O=D) 2.13 or newer if you are compiling from the default branch to compile
